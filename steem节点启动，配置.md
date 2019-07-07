@@ -1,3 +1,4 @@
+# 节点启动
 1. 代码下载 [steem下载地址](https://github.com/steemit/steem)
 2. 必要依赖库下载安装
 ``` 
@@ -72,6 +73,9 @@ data文件夹存放数据，以及配置文件，首次启动会自动在该文�
 如要改变默认矿工名称则需将上述代码中的initminer2替换，并将公钥替换
 重新编译代码，`cd build  sudo make -j$(nproc) steemd`
 
+设置应分叉需要的节点数，单节点时可设置为1，
+`#define STEEM_HARDFORK_REQUIRED_WITNESSES     2 // 17 of the 21 dpos witnesses (20 elected and 1 virtual time) required for hardfork. This guarantees 75% participation on all subsequent rounds.`
+
 启动前需配置config.ini文件：
 ```
 plugin =   该节点启动的插件
@@ -80,5 +84,6 @@ webserver-http-endpoint = 101.76.219.253:8090 可使用http链接的端口
 webserver-ws-endpoint =101.76.219.253:8091 可使用webserver链接的端口
 witness = 矿工名
 private-key 矿工的私钥
+required-participation = 0 单节点可挖矿
 ```
 启动：`./build/programs/steemd/steemd --data-dir ./data`,现在可正常挖矿
