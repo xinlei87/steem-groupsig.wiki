@@ -8,11 +8,10 @@ tips:steem基于插件机制，某个节点具有的功能取决于其启动时�
   - net/:加点发现，链接
   - plugin/:各种插件的具体实现
   - protocol/:区块，交易，操作的结构的定义，（steem中的交易由多个操作（operation）构成，区块有头部和若干交易组成，头部还是交易的默克尔根以及时间戳等组成）
-
+- steem系统交易的解析 [steem交易](https://lrita.github.io/2018/06/24/steemd-source-3/)
 
 ### c++预备知识
 - lambda表达式：[c++的lambda表达式](https://www.jianshu.com/p/d686ad9de817)
 - 智能指针：[智能指针](https://www.jianshu.com/p/e4919f1c3a28)
 - 多线程与异步编程：[c++多线程](https://www.cnblogs.com/ittinybird/p/4820142.html)
 - boost::multi_index库，为数据建立多重索引，使用不同的可以进行排序，其中涉及到红黑树，b/b+树
-  
