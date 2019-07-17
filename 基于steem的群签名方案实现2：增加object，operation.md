@@ -257,7 +257,7 @@
     ```
    1. 在`libraries/protocol/include/steem/procotol/operations.hpp`增加`commit_paper_operation`,该文当中定义的operation的顺序不能轻易改变，某个operaion的位置是operation的id，在交易的序列化，验证签名中都需要用到，而且这里的顺序，必须与steem-python中的operaion的顺序相同
    2. 增加该operation执行时的相关信息
-   在`librairies/plugins/include/steem/plugins/rc/resource/resource_size.hpp`中的`struct operation_exec_info`增加 `commit_paper_operation_exec_time = 897000`,时间可以自己设置，在文件底部同样增加上`commit_paper_operation_exec_time`的反射。在libraries/plugins/rc/resource_count.cpp中的`struct count_operaion_visitor`中增加如下代码：
+   在`librairies/plugins/include/steem/plugins/rc/resource/resource_sizes.hpp`中的`struct operation_exec_info`增加 `commit_paper_operation_exec_time = 897000`,时间可以自己设置，在文件底部同样增加上`commit_paper_operation_exec_time`的反射。在libraries/plugins/rc/resource_count.cpp中的`struct count_operaion_visitor`中增加如下代码：
    ```
         void operator()( const commit_paper_operation& op )const
         {
