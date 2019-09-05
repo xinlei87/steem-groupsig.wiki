@@ -87,3 +87,5 @@ private-key 矿工的私钥
 required-participation = 0 单节点可挖矿
 ```
 启动：`./build/programs/steemd/steemd --data-dir ./data`,现在可正常挖矿
+
+创建账户需要通过cli_wallet
