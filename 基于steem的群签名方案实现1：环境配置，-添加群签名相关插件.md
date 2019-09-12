@@ -18,7 +18,7 @@
     [pbc下载地址](https://crypto.stanford.edu/pbc/)
     下载完成后，解压，进入文件夹中
     ```
-        ./configure --prefix = /usr
+        ./configure --prefix=/usr
         make
         sudo make install
     ```
